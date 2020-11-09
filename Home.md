@@ -12,3 +12,4 @@ Victor Mascarell Ascó
 * **peliculas_warner_2010-2019.csv**. Dataset en formato .csv y con ; como separador. Alberga los 301 estrenos de películas de la Warner Bros durante los años 2010-2019. Cuenta con 13 campos: Title, Box office dolars, Budget dolars, Country, Directed by, Distributed by, Music by, Production company, Release dates, Release day, Starring, Written by y Time min.
 * **vicmascarell_PRA1-TYC_DATOS.pdf**. Documento que contiene las respuestas a las preguntas propuestas con la imagen esquemática del proyecto, la explicación del este y la bibliografía utilizada. 
 
+##### DOI
